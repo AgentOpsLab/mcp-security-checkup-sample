@@ -33,7 +33,7 @@ New checks added on Dec 29, 2026:
 ## Tools & Services
 
 - **DIY Offline Audit Kit ($15 one-time, MIT licensed):** [MCP & Agent Skill Security Audit Kit on Gumroad](https://synergy0408.gumroad.com/l/ugvuzj) — includes `mcp_config_lint.py`, `skill_preflight.sh`, hardened Docker/MCP templates, 25-point PDF checklist, and unit tests.
-- **Done-for-You 48h Security Checkup ($200 / $500 / $800):** [Order on Fiverr](https://www.fiverr.com/jia_jack/audit-your-mcp-server-configs-and-ai-agent-skills-in-48-hours) — strictly read-only static review with severity-graded PDF/Markdown report, fix diffs, and optional hardening + verified re-test.
+- **Done-for-You 48h Security Checkup ($200 / $500 / $800):** Email [syi2005suk@gmail.com](mailto:syi2005suk@gmail.com?subject=48h%20MCP%20Security%20Checkup%20Inquiry) — strictly read-only static review with severity-graded PDF/Markdown report, fix diffs, and optional hardening + verified re-test.
 
 ## Channels
 
